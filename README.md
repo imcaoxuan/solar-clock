@@ -11,6 +11,12 @@ npm start
 npm test
 ```
 
+dist/ 不入库，克隆后先构建再启动（构建需联网，仅用于从 npm 获取 tz-lookup 的浏览器文件）：
+
+```sh
+npm run build
+```
+
 也可将 dist/ 直接交给 Caddy/Nginx 等静态服务器。定位需 HTTPS 或 localhost；普通 HTTP 的远程页面可能无法调用 GPS。Node 服务用于轻量自托管，公网部署建议通过 HTTPS 反向代理。
 
 ## 三种显示

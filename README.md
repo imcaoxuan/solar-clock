@@ -11,7 +11,7 @@ npm start
 npm test
 ```
 
-dist/ 不入库，克隆后先构建再启动（构建需联网，仅用于从 npm 获取 tz-lookup 的浏览器文件）：
+dist/ 不入库，克隆后先构建再启动（仅复制静态文件，无需联网）：
 
 ```sh
 npm run build
@@ -31,9 +31,10 @@ npm run build
 
 ## 文件与依赖
 
-- dist/index.html、style.css、app.mjs：页面与交互
-- dist/solar.mjs：天文计算与时间换算
-- dist/tz.js：来自 @photostructure/tz-lookup 11.7.0，许可证见 dist/tz-LICENSE.txt
+- index.html、style.css、app.mjs：页面与交互（源文件，位于仓库根目录）
+- solar.mjs：天文计算与时间换算
+- tz.js、tz-LICENSE.txt：来自 @photostructure/tz-lookup 11.7.0
+- build.mjs：将以上六个文件复制到 dist/（npm run build）
 - server.mjs：无依赖 Node.js 静态服务器
 - test.mjs：时区、夏令时、反解、日期变更线、纬度模型与 pvlib 对照测试
 
